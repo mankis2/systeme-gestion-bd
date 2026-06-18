@@ -1,0 +1,6 @@
+{
+  "name": "Système de Gestion de Colis",
+  "description": "Portail client et tableau de bord agent pour le suivi, le retrait et la livraison de colis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
